@@ -1,0 +1,28 @@
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# FAISS index (optional: remove if you want to commit a pre-built index)
+faiss_index/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/

@@ -1,0 +1,20 @@
+# Conversational Document Intelligence
+# LLM & orchestration
+langchain>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-core>=0.3.0
+
+# Vector store
+faiss-cpu>=1.8.0
+
+# Document processing
+pypdf>=4.0.0
+
+# Environment & UI
+python-dotenv>=1.0.0
+streamlit>=1.35.0
+
+# Utilities
+tiktoken>=0.7.0
